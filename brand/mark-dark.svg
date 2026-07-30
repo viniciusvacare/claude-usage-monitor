@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Claude Usage Monitor">
+  <title>Claude Usage Monitor</title>
+  <g fill="none" stroke-width="8">
+    <path d="M50.021 19.381A22 22 0 0 1 22.702 51.939" stroke="#383835"/>
+    <path d="M22.702 51.939A22 22 0 0 1 15.371 46.404" stroke="#3987e5"/>
+    <path d="M14.640 45.514A22 22 0 0 1 11.574 40.170" stroke="#d95926"/>
+    <path d="M11.174 39.090A22 22 0 0 1 12.127 22.563" stroke="#199e70"/>
+    <path d="M12.648 21.536A22 22 0 0 1 50.021 19.381" stroke="#c98500"/>
+  </g>
+  <path d="M25.238 46.501 20.167 57.377" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,9 @@
+<!--
+  Variante monocromática para a bandeja do sistema e qualquer uso abaixo de 32px.
+  Herda a cor do contexto via currentColor.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Claude Usage Monitor">
+  <title>Claude Usage Monitor</title>
+  <path d="M22.702 51.939A22 22 0 1 1 50.021 19.381" fill="none" stroke="currentColor" stroke-width="9"/>
+  <path d="M25.449 46.048 19.955 57.830" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round"/>
+</svg>
