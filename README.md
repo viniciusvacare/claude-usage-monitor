@@ -249,3 +249,11 @@ autenticação, "No response requested".
   painel do Claude — na ordem de segundos, não de minutos.
 - Sessões com mais de 90 dias somem do histórico (constante `RETENTION_DAYS`
   em `aggregator.rs`).
+
+---
+
+## Contribuindo
+
+Encontrou um bug ou tem uma ideia? Abra uma [issue](https://github.com/viniciusvacare/claude-usage-monitor/issues).
+Para mandar código, crie uma branch a partir da `main`, rode `cd src-tauri && cargo test`
+e `npm run build` antes de abrir o PR, e descreva no PR o que mudou e como testou.
