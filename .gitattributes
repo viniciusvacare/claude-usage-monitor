@@ -1,0 +1,16 @@
+# Normaliza quebras de linha: LF no repositório, nativo no checkout
+* text=auto
+
+*.ps1  text eol=crlf
+*.cmd  text eol=crlf
+*.bat  text eol=crlf
+*.sh   text eol=lf
+
+# Lockfiles: sem diff linha a linha
+package-lock.json -diff
+Cargo.lock        -diff
+
+# Binários
+*.png   binary
+*.ico   binary
+*.icns  binary
